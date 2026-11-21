@@ -11,8 +11,8 @@ $this->load->view('includes/header');
 
                     <div class="visual-textbox pt-0">
                         <span
-                            class="text-white limited-offer py-15 px-15 rounded-pill mb-15 d-inline-block fa-xs">Your Trusted Loan Assistance Partner</span>
-                        <h1 class="text-light fw-bold">Meet <span class="text-orange">BhartFundWay.</span><br> Explore Smarter Loan<br> Options With Us.
+                            class="text-white limited-offer py-15 px-15 rounded-pill mb-15 d-inline-block fa-xs">Your Trusted Loan consultation Partner</span>
+                        <h1 class="text-light fw-bold">Meet <span class="text-orange">BhartFundWay.</span><br> Explore Smarter Loan<br> Consultation  With Us.
                         </h1>
                         <p class="text-light">BharatFundWay helps you explore suitable loan options through participating lending partners with professional guidance and application support.</p>
 
@@ -63,7 +63,7 @@ $this->load->view('includes/header');
                                 <div class="textbox ms-20">
                                     <h3 class="h4 text-blue">Registered Office</h3>
                                     <address>
-                                        Shop No.119, xyz road, Surat - 355650, India
+                                        <?php echo COMPANY_ADDRESS; ?>
                                     </address>
                                 </div>
                             </div>
@@ -76,7 +76,7 @@ $this->load->view('includes/header');
         </div>
     </section>
 
-
+<!--
     <section class="business-loan-process bg-light-sky pt-60 pt-md-60 pt-xl-70 pb-60 pb-xl-70 pb-md-60">
         <div class="container">
             <div class="row">
@@ -158,7 +158,7 @@ $this->load->view('includes/header');
         </div>
     </section>
 
-
+-->
     <section class="section section-theme-9 featured_Jobs_Block pt-60 pt-md-60 pt-xl-70 pb-60 pb-xl-70 pb-md-60" id="">
         <div class="container">
 
@@ -517,17 +517,16 @@ $this->load->view('includes/header');
                                                 Online</span></h3>
                                         <p>Discover personal loan options from participating lending partners based on your eligibility and financial requirements.</p>
                                         <ul class="steps-list d-block mb-10">
-                                            <li class="ps-0 py-0 pe-0 mb-lg-0 mb-10"> <i class="icon-check"></i>Simple Online Application
+                                            <li class="ps-0 py-0 pe-0 mb-lg-0 mb-10"> <i class="icon-check"></i>On-Call Assistance
                                             </li>
                                             <li class="ps-0 py-0 pe-0 mb-lg-0 mb-10">
-                                                <i class="icon-check"></i>Eligibility-Based Loan Options
+                                                <i class="icon-check"></i>Partnered With Multiple NBFCs
                                             </li>
-                                            <li class="ps-0 py-0 pe-0 mb-lg-0 mb-10"><i class="icon-check"></i>Flexible Repayment Terms*</li>
+                                            <li class="ps-0 py-0 pe-0 mb-lg-0 mb-10"><i class="icon-check"></i>100% Online Process</li>
                                         </ul>
                                         <div class="btns d-flex align-items-center pb-0">
                                             <a href="<?php echo site_url('onlineprocess/applynow'); ?>"
-                                                class="btn btn-orange btn-sm rounded-pill"><span class="btn-text">Apply
-                                                    Now <img
+                                                class="btn btn-orange btn-sm rounded-pill"><span class="btn-text">Get consultation Now <img
                                                         src="<?php echo base_url('assets/images/icons/arrow-right.png'); ?>"
                                                         alt="Video Image"></span></a>
                                         </div>
@@ -546,7 +545,7 @@ $this->load->view('includes/header');
             </div>
         </div>
     </section>
-
+<!--
     <section class="section section-theme-5 how-work-block pt-60 pt-md-60 pt-xl-70 pb-60 pb-xl-70 pb-md-60">
         <div class="container">
             <div class="row">
@@ -576,7 +575,7 @@ $this->load->view('includes/header');
             </div>
         </div>
     </section>
-
+-->
     <section
         class="section section-contact section-theme-1 pt-60 pt-md-60 pt-xl-70 pb-60 pb-xl-70 pb-md-60 contact-section bg-light-sky"
         id="contactus">
@@ -639,7 +638,7 @@ $this->load->view('includes/header');
                                 <div class="textbox ms-20">
                                     <h3 class="h4 text-blue">Head Office</h3>
                                     <address>
-                                        Shop No.119, xyz road, Surat - 355650, India
+                                        <?php echo COMPANY_ADDRESS; ?>
                                     </address>
                                 </div>
                             </div>
