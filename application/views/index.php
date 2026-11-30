@@ -292,7 +292,7 @@ $this->load->view('includes/header');
                                     </div>
 
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonil-1.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Dhruv Vekariya</p>
@@ -313,7 +313,7 @@ $this->load->view('includes/header');
                                         <p>I found the platform simple to use. The guidance helped me understand the documentation and application requirements.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Hetal Gajera</p>
@@ -334,7 +334,7 @@ $this->load->view('includes/header');
                                         <p>The team explained the loan process clearly. I appreciated their professional approach and helpful communication.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-3.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Nirav Dobariya</p>
@@ -355,7 +355,7 @@ $this->load->view('includes/header');
                                         <p>BharatFundWay provided useful information about different loan options. The overall experience was informative and convenient.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-4.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Krupa Kachhadiya</p>
@@ -376,7 +376,7 @@ $this->load->view('includes/header');
                                         <p>The application process was well explained. I received helpful guidance about eligibility and the required documents.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonil-1.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Jaydeep Savaliya/p>
@@ -397,7 +397,7 @@ $this->load->view('includes/header');
                                         <p>I liked how the platform presented financial information in a simple way. It made exploring loan options easier.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Mansi Radadiya</p>
@@ -418,7 +418,7 @@ $this->load->view('includes/header');
                                         <p>The support team helped me understand the different stages of the loan application. Their communication was clear and professional.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Harshil Babariya</p>
@@ -439,7 +439,7 @@ $this->load->view('includes/header');
                                         <p>BharatFundWay made it easier to learn about financing options. The information was straightforward and useful.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Niyati Dholakiya</p>
@@ -460,7 +460,7 @@ $this->load->view('includes/header');
                                         <p>I appreciated the clear explanation of loan eligibility and documentation. The platform was easy to navigate.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Parth Chovatiya</p>
@@ -481,7 +481,7 @@ $this->load->view('includes/header');
                                         <p>The team provided helpful guidance throughout my enquiry. I found the experience organised and informative.”</p>
                                     </div>
                                     <div class="mb-10">
-                                        <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                        <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                             alt="image" class="img-fluid process-border-img m-auto">
                                     </div>
                                     <p class="card-position mb-0 lh-sm text-blue">Riddhi Vaghasiya</p>

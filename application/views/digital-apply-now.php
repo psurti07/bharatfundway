@@ -590,7 +590,7 @@ $this->load->view('includes/header-apply.php');
                                 </div>
 
                                 <div class="mb-10">
-                                    <img src="<?php echo base_url('assets/images/testimonial/testimonil-1.png'); ?>"
+                                    <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                         alt="image" class="img-fluid process-border-img m-auto">
                                 </div>
                                 <p class="card-position mb-0 lh-sm text-blue">Rohan Bedi</p>
@@ -612,7 +612,7 @@ $this->load->view('includes/header-apply.php');
                                         on documents and next steps was helpful.”</p>
                                 </div>
                                 <div class="mb-10">
-                                    <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                    <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                         alt="image" class="img-fluid process-border-img m-auto">
                                 </div>
                                 <p class="card-position mb-0 lh-sm text-blue">Rohan Bedi</p>
@@ -634,7 +634,7 @@ $this->load->view('includes/header-apply.php');
                                         on documents and next steps was helpful.”</p>
                                 </div>
                                 <div class="mb-10">
-                                    <img src="<?php echo base_url('assets/images/testimonial/testimonial-3.png'); ?>"
+                                    <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                         alt="image" class="img-fluid process-border-img m-auto">
                                 </div>
                                 <p class="card-position mb-0 lh-sm text-blue">Rohan Bedi</p>
@@ -656,7 +656,7 @@ $this->load->view('includes/header-apply.php');
                                         on documents and next steps was helpful.”</p>
                                 </div>
                                 <div class="mb-10">
-                                    <img src="<?php echo base_url('assets/images/testimonial/testimonial-4.png'); ?>"
+                                    <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                         alt="image" class="img-fluid process-border-img m-auto">
                                 </div>
                                 <p class="card-position mb-0 lh-sm text-blue">Rohan Bedi</p>
@@ -678,7 +678,7 @@ $this->load->view('includes/header-apply.php');
                                         on documents and next steps was helpful.”</p>
                                 </div>
                                 <div class="mb-10">
-                                    <img src="<?php echo base_url('assets/images/testimonial/testimonil-1.png'); ?>"
+                                    <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>"
                                         alt="image" class="img-fluid process-border-img m-auto">
                                 </div>
                                 <p class="card-position mb-0 lh-sm text-blue">Rohan Bedi</p>
@@ -700,7 +700,7 @@ $this->load->view('includes/header-apply.php');
                                         on documents and next steps was helpful.”</p>
                                 </div>
                                 <div class="mb-10">
-                                    <img src="<?php echo base_url('assets/images/testimonial/testimonial-2.png'); ?>"
+                                    <img src="<?php echo base_url('assets/images/testimonial/user.png'); ?>" style="width: 30px; height: 30px;"
                                         alt="image" class="img-fluid process-border-img m-auto">
                                 </div>
                                 <p class="card-position mb-0 lh-sm text-blue">Rohan Bedi</p>
